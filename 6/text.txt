@@ -1,0 +1,17 @@
+##comands
+
+privet111313@compute-vm-2-2-10-hdd-1797096136493:~$ hostname
+compute-vm-2-2-10-hdd-1797096136493
+
+privet111313@compute-vm-2-2-10-hdd-1797096136493:~$ ip -brief address
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+eth0             UP             10.10.0.33/24 metric 100 fe80::d20d:deff:fea4:984c/64 
+
+##subnetwork
+IPv4 CIDR 10.10.0.0/24
+
+##vm
+
+Внутренний IPv4-адрес 10.10.0.33
+Публичный IPv4-адрес 153.51.171.63
+
